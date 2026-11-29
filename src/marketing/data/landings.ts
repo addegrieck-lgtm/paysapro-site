@@ -97,7 +97,7 @@ export const LANDINGS: Landing[] = [
     ],
     related: [
       { label: 'Facture électronique Factur-X', to: '/logiciel-facture-electronique' },
-      { label: 'Batipro AI, pour les artisans du BTP', to: '/logiciel-devis-batiment' },
+      { label: 'Le logiciel de devis paysagiste', to: '/logiciel-devis-paysagiste' },
       { label: 'Facture d’acompte : mode d’emploi', to: '/blog/facture-acompte-travaux' },
       { label: 'Mentions obligatoires d’une facture', to: '/blog/mentions-obligatoires-facture-artisan' },
       { label: 'Tarifs', to: '/tarifs' },
