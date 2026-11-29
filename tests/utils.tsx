@@ -57,6 +57,7 @@ export const PAGES: [path: string, h1: RegExp][] = [
   ['/outils/calcul-volume', /Calcul de volume/],
   ['/outils/calcul-cloture', /Calcul de clôture/],
   ['/outils/calcul-marge', /Calcul de marge/],
+  ['/outils/coefficient-de-vente', /Coefficient de vente du paysagiste/],
   ['/blog', /Conseils pour les paysagistes/],
   ['/blog/comment-faire-un-devis-paysagiste', /Comment faire un devis paysagiste/],
   ['/blog/calculer-surface-terrasse', /surface d’une terrasse/],

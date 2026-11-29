@@ -1,4 +1,4 @@
-import { ArrowRight, Calculator as CalcIcon, Fence, Layers, Percent, Ruler } from 'lucide-react';
+import { ArrowRight, Calculator as CalcIcon, Fence, Layers, Percent, Ruler, Sprout } from 'lucide-react';
 import { Link } from 'react-router';
 import { TOOLS, TOOLS_FAQ, toolByPath, type ToolId } from '../data/tools';
 import { usePageMeta } from '../components/usePageMeta';
@@ -11,7 +11,7 @@ import { FAQ } from '../components/FAQ';
 import { Container } from '../components/ui';
 import NotFoundPage from './NotFoundPage';
 
-const ICONS: Record<ToolId, typeof Ruler> = { surface: Ruler, volume: Layers, cloture: Fence, marge: Percent };
+const ICONS: Record<ToolId, typeof Ruler> = { surface: Ruler, volume: Layers, cloture: Fence, marge: Percent, coefficient: Sprout };
 
 /** Sommaire des outils gratuits. */
 export function ToolsIndexPage() {

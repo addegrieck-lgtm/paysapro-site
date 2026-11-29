@@ -2,7 +2,7 @@
  * Outils de calcul gratuits (référencement + utilité réelle sur le chantier).
  * Title / description : src/marketing/config/pages.json. Calculs : components/tools/Calculators.tsx.
  */
-export type ToolId = 'surface' | 'volume' | 'cloture' | 'marge';
+export type ToolId = 'surface' | 'volume' | 'cloture' | 'marge' | 'coefficient';
 
 export interface Tool {
   id: ToolId;
@@ -173,7 +173,65 @@ export const TOOLS: Tool[] = [
       },
     ],
     related: [
+      { label: 'Coefficient de vente par catégorie (végétaux, matériaux)', to: '/outils/coefficient-de-vente' },
       { label: 'Comment chiffrer la création d’une pelouse ?', to: '/blog/comment-chiffrer-creation-pelouse' },
+      { label: 'Le logiciel de devis paysagiste Paysapro AI', to: '/logiciel-devis-paysagiste' },
+    ],
+  },
+  {
+    id: 'coefficient',
+    path: '/outils/coefficient-de-vente',
+    name: 'Coefficient de vente',
+    short: 'Prix de vente des végétaux, matériaux et locations à partir du prix d’achat et d’un coefficient par catégorie.',
+    h1: 'Coefficient de vente du paysagiste : végétaux, matériaux, location',
+    intro: 'Un coefficient de vente transforme un prix d’achat en prix de vente : prix de vente HT = prix d’achat HT × coefficient. Saisissez vos achats par catégorie et le coefficient de chacune : l’outil calcule le prix de vente, la marge sur achats et le coefficient moyen du chantier. Il donne aussi le coefficient à appliquer pour atteindre le taux de marque que vous visez.',
+    method: [
+      {
+        heading: 'Le coefficient de vente, c’est quoi ?',
+        paragraphs: [
+          'Le coefficient de vente est le nombre par lequel vous multipliez le prix d’achat hors taxes d’un produit pour obtenir son prix de vente hors taxes. Un sac de terreau acheté 8 € HT et vendu avec un coefficient de 1,5 est facturé 12 € HT.',
+          'Un coefficient de 1,5 ne veut pas dire 50 % de marge sur le prix de vente : la marge de 4 € représente 50 % du prix d’achat (taux de marge), mais 33,3 % du prix de vente (taux de marque).',
+        ],
+      },
+      {
+        heading: 'Pourquoi un coefficient différent par catégorie',
+        paragraphs: ['Toutes les fournitures ne vous coûtent pas la même chose une fois achetées. Le coefficient doit couvrir ce que le prix d’achat ne montre pas :'],
+        list: [
+          'végétaux : pertes, plants qui ne reprennent pas et que vous remplacez, arrosage et stockage avant plantation, temps passé à choisir chez le pépiniériste ;',
+          'matériaux lourds (pierre, dalles, gravier, terre) : transport, manutention, casse, temps de commande ;',
+          'location de matériel : souvent refacturée au plus près de son coût, le temps d’utilisation étant déjà payé par la main-d’œuvre ;',
+          'petites fournitures et consommables : souvent oubliés, à regrouper dans une ligne ou dans le coefficient des matériaux.',
+        ],
+      },
+      {
+        heading: 'Les formules du coefficient de vente',
+        list: [
+          'Prix de vente HT = prix d’achat HT × coefficient.',
+          'Coefficient = prix de vente HT ÷ prix d’achat HT.',
+          'Taux de marge = coefficient − 1 (un coefficient de 1,3 donne 30 % de taux de marge).',
+          'Taux de marque = 1 − 1 ÷ coefficient (un coefficient de 1,3 donne 23,1 % de taux de marque).',
+          'Coefficient pour un taux de marque visé = 1 ÷ (1 − taux de marque) : 35 % visés donnent un coefficient de 1,538.',
+        ],
+      },
+      {
+        heading: 'Les erreurs fréquentes',
+        list: [
+          'Appliquer le coefficient au prix public au lieu du prix net que vous payez après remise : la marge réelle est alors plus élevée que prévu, et votre prix moins compétitif.',
+          'Compter deux fois les frais généraux : s’ils sont déjà dans votre taux horaire de main-d’œuvre, le coefficient des fournitures n’a pas à les couvrir une seconde fois.',
+          'Confondre coefficient et TVA : le coefficient s’applique sur des montants hors taxes ; la TVA s’ajoute ensuite sur le devis.',
+          'Garder le même coefficient quand les prix d’achat montent : vos prix de vente doivent suivre les tarifs de vos fournisseurs.',
+        ],
+      },
+      {
+        heading: 'Les coefficients de vente dans Paysapro AI',
+        paragraphs: [
+          'Dans Paysapro AI, vous fixez un coefficient par catégorie d’achats (végétaux, matériaux, équipements, consommables, location) et vous importez les tarifs de vos fournisseurs. Le prix de vente de chaque produit de votre catalogue est calculé à partir de son prix d’achat et du coefficient de sa catégorie : il suit vos tarifs, sans recalcul à la main.',
+        ],
+      },
+    ],
+    related: [
+      { label: 'Calculer la marge d’un chantier', to: '/outils/calcul-marge' },
+      { label: 'Comment calculer son taux horaire de paysagiste ?', to: '/blog/calculer-taux-horaire-paysagiste' },
       { label: 'Le logiciel de devis paysagiste Paysapro AI', to: '/logiciel-devis-paysagiste' },
     ],
   },

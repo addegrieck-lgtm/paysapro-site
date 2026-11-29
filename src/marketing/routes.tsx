@@ -56,6 +56,7 @@ export const ROUTE_PATHS = [
   '/outils/calcul-volume',
   '/outils/calcul-cloture',
   '/outils/calcul-marge',
+  '/outils/coefficient-de-vente',
   '/integrer/:tool',
   '/blog',
   '/blog/:slug',

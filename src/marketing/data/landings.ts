@@ -570,6 +570,7 @@ export const LANDINGS: Landing[] = [
       { label: 'Voir un exemple de devis paysagiste commenté', to: '/modele-devis-paysagiste' },
       { label: 'Comment faire un devis paysagiste ?', to: '/blog/comment-faire-un-devis-paysagiste' },
       { label: 'Calculer la marge d’un chantier (outil gratuit)', to: '/outils/calcul-marge' },
+      { label: 'Coefficient de vente des végétaux et matériaux (outil gratuit)', to: '/outils/coefficient-de-vente' },
       { label: 'Gestion des clients (CRM paysagiste)', to: '/crm-paysagiste' },
       { label: 'Contrats d’entretien d’espaces verts', to: '/logiciel-contrat-entretien-espaces-verts' },
       { label: 'Facture électronique pour paysagistes', to: '/facture-electronique-paysagiste' },

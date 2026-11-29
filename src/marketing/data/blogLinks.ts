@@ -30,6 +30,7 @@ export const AUTO_LINKS: { pattern: RegExp; to: string }[] = [
   { pattern: /artisans? du BTP|(?:assurance|garantie) décennale/i, to: '/logiciel-devis-batiment' },
   { pattern: /taux réduits?(?: de TVA)?/i, to: '/blog/tva-travaux-renovation-taux-reduit' },
   { pattern: /terre végétale/i, to: '/outils/calcul-volume' },
+  { pattern: /coefficients? (?:de vente|multiplicateurs?)/i, to: '/outils/coefficient-de-vente' },
   { pattern: /photos du chantier/i, to: '/application-paysagiste' },
   { pattern: /fichiers? clients?|fiches? clients?/i, to: '/crm-paysagiste' },
 ];

@@ -211,5 +211,11 @@
     "description": "Facture électronique pour paysagistes : ce qui change en 2027 selon vos clients (particuliers, entreprises, mairies) et vos factures déjà en Factur-X.",
     "priority": "0.8",
     "updated": "2026-11-24"
+  },
+  "/outils/coefficient-de-vente": {
+    "title": "Coefficient de vente paysagiste : calcul | Paysapro AI",
+    "description": "Coefficient de vente du paysagiste : prix de vente des végétaux, matériaux et locations à partir du prix d’achat, marge sur achats et taux de marque.",
+    "priority": "0.7",
+    "updated": "2026-11-29"
   }
 }

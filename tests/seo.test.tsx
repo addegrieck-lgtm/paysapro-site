@@ -5,7 +5,7 @@ import pages from '../src/marketing/config/pages.json';
 import { LANDINGS } from '../src/marketing/data/landings';
 import { TOOLS } from '../src/marketing/data/tools';
 import { articleSeoTitle, publishedArticles } from '../src/marketing/data/blog';
-import { computeFence, computeMargin, computeSurface, computeVolume, parseNumber, priceForMarkRate } from '../src/marketing/components/tools/Calculators';
+import { coefficientForMarkRate, computeCoefficients, computeFence, computeMargin, computeSurface, computeVolume, parseNumber, priceForMarkRate } from '../src/marketing/components/tools/Calculators';
 import { renderPage } from './utils';
 
 const entries = Object.entries(pages as Record<string, { title: string; description: string; noindex?: boolean }>);
@@ -110,6 +110,32 @@ describe('calculateurs', () => {
     await user.clear(taux);
     await user.type(taux, '100');
     expect(screen.getByRole('status')).toHaveTextContent('—');
+  });
+
+  it('coefficient de vente : total vendu, coefficient moyen pondéré, coefficient pour un taux de marque', () => {
+    const r = computeCoefficients([
+      { cost: 600, coefficient: 1.8 },
+      { cost: 900, coefficient: 1.3 },
+      { cost: 150, coefficient: 1.15 },
+    ]);
+    expect(r.cost).toBe(1650);
+    expect(r.price).toBeCloseTo(2422.5, 6);
+    expect(r.margin).toBeCloseTo(772.5, 6);
+    expect(r.coefficient).toBeCloseTo(1.4682, 4);
+    expect(r.markRate).toBeCloseTo(31.889, 3);
+    expect(coefficientForMarkRate(35)).toBeCloseTo(1.5385, 4);
+    expect(coefficientForMarkRate(100)).toBeNaN();
+    expect(computeCoefficients([]).coefficient).toBeNaN();
+  });
+
+  it('le calculateur de coefficient se met à jour à la saisie', async () => {
+    const user = userEvent.setup();
+    await renderPage('/outils/coefficient-de-vente');
+    expect(screen.getByRole('status')).toHaveTextContent('2 422,5 €');
+    const [vegetaux] = screen.getAllByLabelText(/Coefficient/);
+    await user.clear(vegetaux!);
+    await user.type(vegetaux!, '2');
+    expect(screen.getByRole('status')).toHaveTextContent('2 542,5 €');
   });
 
   it('le calculateur de surface se met à jour à la saisie', async () => {
