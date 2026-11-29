@@ -42,30 +42,36 @@
     "title": "Logiciel de devis bâtiment pour artisans BTP | Paysapro AI",
     "description": "Logiciel de devis bâtiment pour artisans du BTP : lots, TVA 20 / 10 / 5,5 %, décennale, métrés et signature du client. Essai gratuit 15 jours.",
     "priority": "0.9",
-    "updated": "2026-11-14"
+    "updated": "2026-11-29",
+    "noindex": true
   },
   "/logiciel-devis-electricien": {
     "title": "Logiciel de devis électricien sur mobile | Paysapro AI",
     "description": "Logiciel de devis pour électricien : points lumineux, prises, tableau, mise en conformité NF C 15-100, TVA 10 % et signature du client. Essai gratuit 15 jours.",
-    "priority": "0.8"
+    "priority": "0.8",
+    "noindex": true,
+    "updated": "2026-11-29"
   },
   "/logiciel-devis-plombier": {
     "title": "Logiciel de devis plombier chauffagiste | Paysapro AI",
     "description": "Logiciel de devis plombier chauffagiste : salle de bains, chauffe-eau, radiateurs, TVA 10 % ou 5,5 % et signature en ligne. Essai gratuit 15 jours.",
     "priority": "0.8",
-    "updated": "2026-11-14"
+    "updated": "2026-11-29",
+    "noindex": true
   },
   "/logiciel-devis-peintre": {
     "title": "Logiciel de devis peintre en bâtiment | Paysapro AI",
     "description": "Logiciel de devis peintre en bâtiment : surfaces de murs ouvertures déduites, litres de peinture et signature du client. Essai gratuit 15 jours.",
     "priority": "0.8",
-    "updated": "2026-11-14"
+    "updated": "2026-11-29",
+    "noindex": true
   },
   "/logiciel-devis-maconnerie": {
     "title": "Logiciel de devis maçonnerie et gros œuvre | Paysapro AI",
     "description": "Logiciel de devis maçonnerie : dalle, murs en parpaings, chape, mur porteur, volume de béton et sacs de ciment, décennale. Essai gratuit 15 jours.",
     "priority": "0.8",
-    "updated": "2026-11-14"
+    "updated": "2026-11-29",
+    "noindex": true
   },
   "/logiciel-gestion-paysagiste": {
     "title": "Logiciel de gestion pour paysagiste | Paysapro AI",
@@ -211,5 +217,11 @@
     "description": "Facture électronique pour paysagistes : ce qui change en 2027 selon vos clients (particuliers, entreprises, mairies) et vos factures déjà en Factur-X.",
     "priority": "0.8",
     "updated": "2026-11-24"
+  },
+  "/outils/coefficient-de-vente": {
+    "title": "Coefficient de vente paysagiste : calcul | Paysapro AI",
+    "description": "Coefficient de vente du paysagiste : prix de vente des végétaux, matériaux et locations à partir du prix d’achat, marge sur achats et taux de marque.",
+    "priority": "0.7",
+    "updated": "2026-11-29"
   }
 }

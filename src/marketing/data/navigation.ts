@@ -9,13 +9,13 @@ export const MAIN_NAV: NavItem[] = [
   { label: 'Fonctionnalités', to: '/fonctionnalites' },
   { label: 'Comment ça marche', to: '/comment-ca-marche' },
   { label: 'Pour qui ?', to: '/#pour-qui' },
-  { label: 'Artisans du BTP', to: '/logiciel-devis-batiment' },
   ...(MARKETING_CONFIG.showPricing ? [{ label: 'Tarifs', to: '/tarifs' }] : []),
   { label: 'FAQ', to: '/faq' },
 ];
 
 // Pied de page : colonnes courtes et équilibrées (chaque page n'y figure qu'une fois).
-// Les liens vers les pages métier comptent pour le référencement : on les regroupe, on ne les retire pas.
+// Les pages BTP (devis bâtiment, électricien…) sont hors cible paysage : non indexées et absentes du menu
+// depuis le 29/11/2026 (accessibles par lien direct pour les clients Batipro AI).
 export const FOOTER_NAV: { title: string; links: NavItem[] }[] = [
   {
     title: 'Logiciel',
@@ -30,19 +30,19 @@ export const FOOTER_NAV: { title: string; links: NavItem[] }[] = [
     ],
   },
   {
-    title: 'Métiers',
+    title: 'Outils gratuits',
     links: [
-      { label: 'Paysagistes', to: '/logiciel-gestion-paysagiste' },
-      { label: 'Artisans du BTP', to: '/logiciel-devis-batiment' },
-      { label: 'Électriciens', to: '/logiciel-devis-electricien' },
-      { label: 'Plombiers', to: '/logiciel-devis-plombier' },
-      { label: 'Peintres', to: '/logiciel-devis-peintre' },
-      { label: 'Maçons', to: '/logiciel-devis-maconnerie' },
+      { label: 'Calcul de surface', to: '/outils/calcul-surface' },
+      { label: 'Calcul de volume', to: '/outils/calcul-volume' },
+      { label: 'Calcul de clôture', to: '/outils/calcul-cloture' },
+      { label: 'Calcul de marge', to: '/outils/calcul-marge' },
+      { label: 'Coefficient de vente', to: '/outils/coefficient-de-vente' },
     ],
   },
   {
     title: 'Gestion',
     links: [
+      { label: 'Logiciel de gestion paysagiste', to: '/logiciel-gestion-paysagiste' },
       { label: 'Suivi de chantier', to: '/logiciel-gestion-chantier-paysagiste' },
       { label: 'Clients (CRM)', to: '/crm-paysagiste' },
       { label: 'Services à la personne', to: '/logiciel-paysagiste-services-a-la-personne' },

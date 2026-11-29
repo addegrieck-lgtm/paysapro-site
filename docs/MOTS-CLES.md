@@ -74,6 +74,6 @@ Table prête à coller dans l'audit SEO du back-office (une ligne par page, en f
 | `/logiciel-facture-electronique` et `/facture-electronique-paysagiste` | « facture électronique » | La première présente le logiciel pour tous les artisans (exemple bâtiment) ; la seconde répond aux paysagistes selon leurs clients (particuliers, entreprises, mairies). Elles se renvoient l'une à l'autre. |
 | `/logiciel-contrat-entretien-espaces-verts` et `/blog/contrat-entretien-jardin` | « contrat d'entretien » | La page logiciel vise l'outil ; l'article explique quoi écrire dans le contrat. |
 | `/comparatif-logiciel-devis-paysagiste` et `/blog/choisir-logiciel-devis-paysagiste` | « quel logiciel » | Le comparatif compare des produits nommés ; l'article explique les critères de choix. Ils se renvoient l'un à l'autre. |
-| Pages paysage et pages bâtiment | Dilution du positionnement | Les pages bâtiment existent ; ne pas en ajouter tant que le cœur « paysagiste » n'est pas en première page. |
+| Pages paysage et pages bâtiment | Dilution du positionnement | Depuis le 29/11/2026, les 5 pages bâtiment (devis bâtiment, électricien, plombier, peintre, maçonnerie) sont en noindex, hors sitemap et hors menu ; elles restent accessibles par lien direct pour les clients Batipro AI. Les réindexer = retirer `noindex` dans `pages.json`. |
 
 Dans Search Console, *Performances → Requêtes*, cliquer sur une requête puis sur l'onglet *Pages* : si deux pages se partagent les impressions d'une même requête, renforcer la page cible (liens internes) et alléger l'autre.

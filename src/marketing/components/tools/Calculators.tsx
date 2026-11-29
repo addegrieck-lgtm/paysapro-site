@@ -55,6 +55,22 @@ export function computeMargin(cost: number, price: number) {
   };
 }
 
+/**
+ * Coefficients de vente par catégorie d'achats (végétaux, matériaux…) : prix de vente HT = prix d'achat HT × coefficient.
+ * Renvoie le total acheté, le total vendu, la marge sur achats, le coefficient moyen pondéré et le taux de marque.
+ */
+export function computeCoefficients(lines: { cost: number; coefficient: number }[]) {
+  const cost = lines.reduce((s, l) => s + l.cost, 0);
+  const price = lines.reduce((s, l) => s + l.cost * l.coefficient, 0);
+  const margin = price - cost;
+  return { cost, price, margin, coefficient: cost > 0 ? price / cost : NaN, markRate: price > 0 ? (margin / price) * 100 : NaN };
+}
+
+/** Coefficient qui donne le taux de marque visé (marge ÷ prix de vente) : 1 ÷ (1 − taux). Impossible à partir de 100 %. */
+export function coefficientForMarkRate(markRate: number): number {
+  return markRate >= 0 && markRate < 100 ? 1 / (1 - markRate / 100) : NaN;
+}
+
 /** Prix de vente HT qui donne le taux de marque visé (marge ÷ prix de vente). Impossible à partir de 100 %. */
 export function priceForMarkRate(cost: number, markRate: number): number {
   return cost > 0 && markRate < 100 ? cost / (1 - markRate / 100) : NaN;
@@ -290,7 +306,54 @@ function MarginCalculator() {
   );
 }
 
+const COEF_LINES: { id: string; label: string; cost: string; coefficient: string }[] = [
+  { id: 'vegetaux', label: 'Végétaux', cost: '600', coefficient: '1,8' },
+  { id: 'materiaux', label: 'Matériaux et fournitures', cost: '900', coefficient: '1,3' },
+  { id: 'location', label: 'Location de matériel', cost: '150', coefficient: '1,15' },
+];
+
+function CoefficientCalculator() {
+  const [lines, setLines] = useState(COEF_LINES);
+  const [target, setTarget] = useState('35');
+  const set = (id: string, key: 'cost' | 'coefficient', v: string) => setLines((ls) => ls.map((l) => (l.id === id ? { ...l, [key]: v } : l)));
+  const r = computeCoefficients(lines.map((l) => ({ cost: parseNumber(l.cost), coefficient: parseNumber(l.coefficient) })));
+  const ready = r.cost > 0 && r.price > 0;
+  const euro = (n: number) => (ready ? `${fmt(n)} €` : '—');
+  const k = coefficientForMarkRate(parseNumber(target));
+
+  return (
+    <div className="grid gap-6 lg:grid-cols-2">
+      <div className="space-y-5">
+        {lines.map((l) => (
+          <fieldset key={l.id} className="grid grid-cols-2 gap-4">
+            <legend className="mb-1 text-sm font-semibold text-ink">{l.label}</legend>
+            <Field label="Prix d’achat" unit="€ HT" value={l.cost} onChange={(v) => set(l.id, 'cost', v)} />
+            <Field label="Coefficient" unit="×" value={l.coefficient} onChange={(v) => set(l.id, 'coefficient', v)} />
+          </fieldset>
+        ))}
+        <div className="rounded-2xl bg-cream/70 p-4 ring-1 ring-line">
+          <Field label="Taux de marque visé" unit="% du prix de vente" value={target} onChange={setTarget} />
+          <p className="mt-2 text-sm text-ink">
+            Coefficient à appliquer : <strong className="tabular-nums">{Number.isFinite(k) ? `× ${fmt(k, 3)}` : '—'}</strong>
+          </p>
+        </div>
+      </div>
+      <Result
+        items={[
+          { label: 'Prix de vente des achats', value: euro(r.price), strong: true },
+          { label: 'Marge sur achats', value: euro(r.margin) },
+          { label: 'Coefficient moyen', value: ready ? `× ${fmt(r.coefficient, 3)}` : '—' },
+          { label: 'Taux de marque moyen', value: ready ? `${fmt(r.markRate, 1)} %` : '—' },
+          { label: 'Total acheté', value: euro(r.cost) },
+        ]}
+        note="Montants hors taxes. Coefficients d’exemple : remplacez-les par les vôtres. La main-d’œuvre se chiffre à part, avec votre taux horaire."
+      />
+    </div>
+  );
+}
+
 export function Calculator({ id }: { id: ToolId }) {
+  if (id === 'coefficient') return <CoefficientCalculator />;
   if (id === 'marge') return <MarginCalculator />;
   if (id === 'surface') return <SurfaceCalculator />;
   if (id === 'volume') return <VolumeCalculator />;
