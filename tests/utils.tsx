@@ -40,7 +40,7 @@ export const PAGES: [path: string, h1: RegExp][] = [
   ['/aide', /Comment pouvons-nous vous aider/],
   ['/quest-ce-que-paysapro-ai', /Qu’est-ce que Paysapro AI/],
   ['/blog/choisir-logiciel-devis-paysagiste', /choisir un logiciel de devis paysagiste/],
-  ['/logiciel-devis-paysagiste', /logiciel de devis et factures pensé pour les paysagistes/],
+  ['/logiciel-devis-paysagiste', /logiciel de devis pensé pour les paysagistes/],
   ['/logiciel-gestion-paysagiste', /Logiciel de gestion paysagiste/],
   ['/logiciel-gestion-chantier-paysagiste', /Logiciel de gestion de chantier paysagiste/],
   ['/crm-paysagiste', /CRM pour paysagiste/],

@@ -21,16 +21,16 @@
     "priority": "0.9"
   },
   "/logiciel-devis-paysagiste": {
-    "title": "Logiciel devis et facture paysagiste | Paysapro AI",
-    "description": "Logiciel de devis et facture pour paysagistes et entreprises du paysage : métrés au m² et au ml, catalogue de prix, devis signé, facture Factur-X.",
+    "title": "Logiciel devis paysagiste sur mobile | Paysapro AI",
+    "description": "Logiciel de devis paysagiste : photos du chantier, métrés au m² et au ml, catalogue de prix, devis signé en ligne puis facturé en un clic. Essai gratuit.",
     "priority": "0.9",
-    "updated": "2026-11-24"
+    "updated": "2026-12-01"
   },
   "/logiciel-facturation-artisan": {
-    "title": "Logiciel de facturation pour artisan | Paysapro AI",
-    "description": "Logiciel de facturation pour artisan, sur mobile : acompte et solde depuis le devis signé, numérotation continue, avoirs. Essai gratuit 15 jours.",
+    "title": "Logiciel de facturation paysagiste | Paysapro AI",
+    "description": "Logiciel de facturation paysagiste : acompte et solde depuis le devis signé, avoirs, relance des impayés, attestation SAP et factures Factur-X. Essai gratuit.",
     "priority": "0.9",
-    "updated": "2026-11-14"
+    "updated": "2026-12-01"
   },
   "/logiciel-facture-electronique": {
     "title": "Logiciel de facture électronique Factur-X | Paysapro AI",

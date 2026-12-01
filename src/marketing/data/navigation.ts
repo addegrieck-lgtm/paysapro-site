@@ -24,7 +24,7 @@ export const FOOTER_NAV: { title: string; links: NavItem[] }[] = [
       { label: 'Comment ça marche', to: '/comment-ca-marche' },
       { label: 'Tarifs', to: '/tarifs' },
       { label: 'Logiciel de devis', to: '/logiciel-devis-paysagiste' },
-      { label: 'Devis et factures', to: '/logiciel-facturation-artisan' },
+      { label: 'Logiciel de facturation', to: '/logiciel-facturation-artisan' },
       { label: 'Facture électronique', to: '/logiciel-facture-electronique' },
       { label: 'Application mobile', to: '/application-paysagiste' },
     ],
