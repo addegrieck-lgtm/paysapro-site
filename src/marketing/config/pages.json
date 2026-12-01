@@ -223,5 +223,35 @@
     "description": "Coefficient de vente du paysagiste : prix de vente des végétaux, matériaux et locations à partir du prix d’achat, marge sur achats et taux de marque.",
     "priority": "0.7",
     "updated": "2026-11-29"
+  },
+  "/logiciel-devis-cloture": {
+    "title": "Logiciel devis clôture et clôturiste | Paysapro AI",
+    "description": "Logiciel de devis pour clôturistes : chiffrage au mètre linéaire sur le terrain, poteaux et portails, signature en ligne et factures Factur-X.",
+    "priority": "0.7",
+    "updated": "2026-12-01"
+  },
+  "/logiciel-devis-debroussaillage": {
+    "title": "Logiciel devis débroussaillage (OLD) | Paysapro AI",
+    "description": "Devis de débroussaillage au m² pour les obligations légales et l’entretien : élagage, broyage, photos avant/après et signature en ligne.",
+    "priority": "0.7",
+    "updated": "2026-12-01"
+  },
+  "/logiciel-devis-robot-tondeuse": {
+    "title": "Logiciel devis installation robot tondeuse | Paysapro AI",
+    "description": "Devis d’installation de robot tondeuse : robot, câble au mètre, pose, mise en service et entretien d’hiver, avec marge visible et signature en ligne.",
+    "priority": "0.7",
+    "updated": "2026-12-01"
+  },
+  "/logiciel-devis-arrosage-automatique": {
+    "title": "Logiciel devis arrosage automatique | Paysapro AI",
+    "description": "Devis d’arrosage automatique ligne par ligne : tranchées et tuyaux au mètre, zones au m², électrovannes, programmateur et signature en ligne.",
+    "priority": "0.7",
+    "updated": "2026-12-01"
+  },
+  "/logiciel-devis-elagueur": {
+    "title": "Logiciel devis élagueur et arboriste | Paysapro AI",
+    "description": "Logiciel de devis pour élagueurs : chiffrage arbre par arbre avec photos, abattage, dessouchage, broyage, signature en ligne et factures Factur-X.",
+    "priority": "0.7",
+    "updated": "2026-12-01"
   }
 }

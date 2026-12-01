@@ -30,6 +30,16 @@ export const FOOTER_NAV: { title: string; links: NavItem[] }[] = [
     ],
   },
   {
+    title: 'Métiers',
+    links: [
+      { label: 'Clôturiste', to: '/logiciel-devis-cloture' },
+      { label: 'Élagueur', to: '/logiciel-devis-elagueur' },
+      { label: 'Débroussaillage', to: '/logiciel-devis-debroussaillage' },
+      { label: 'Arrosage automatique', to: '/logiciel-devis-arrosage-automatique' },
+      { label: 'Robot tondeuse', to: '/logiciel-devis-robot-tondeuse' },
+    ],
+  },
+  {
     title: 'Outils gratuits',
     links: [
       { label: 'Calcul de surface', to: '/outils/calcul-surface' },

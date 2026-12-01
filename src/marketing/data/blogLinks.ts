@@ -31,6 +31,11 @@ export const AUTO_LINKS: { pattern: RegExp; to: string }[] = [
   { pattern: /artisans? du BTP|artisans? du bâtiment|(?:assurance|garantie) décennale/i, to: '/logiciel-facturation-artisan' },
   { pattern: /terre végétale/i, to: '/outils/calcul-volume' },
   { pattern: /coefficients? (?:de vente|multiplicateurs?)/i, to: '/outils/coefficient-de-vente' },
+  { pattern: /obligations? légales? de débroussaillement|débroussaillage/i, to: '/logiciel-devis-debroussaillage' },
+  { pattern: /élagueurs?|arboristes?|élagage/i, to: '/logiciel-devis-elagueur' },
+  { pattern: /robots? tondeuses?/i, to: '/logiciel-devis-robot-tondeuse' },
+  { pattern: /arrosage automatique|arrosage enterré/i, to: '/logiciel-devis-arrosage-automatique' },
+  { pattern: /clôturistes?|poseurs? de clôture/i, to: '/logiciel-devis-cloture' },
   { pattern: /photos du chantier/i, to: '/application-paysagiste' },
   { pattern: /fichiers? clients?|fiches? clients?/i, to: '/crm-paysagiste' },
 ];

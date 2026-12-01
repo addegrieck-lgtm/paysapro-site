@@ -1,6 +1,6 @@
 # Cartographie des mots-clés — Paysapro AI
 
-Mise à jour : 24 novembre 2026 (positions Search Console du 24/11, 3 mois).
+Mise à jour : 1er décembre 2026, 5 pages métiers ajoutées (positions Search Console du 24/11, 3 mois).
 
 **Une intention = une page.** Avant de créer une page ou un article, vérifier dans ce tableau que l'intention n'a pas déjà sa page cible : sinon, enrichir la page existante.
 
@@ -41,6 +41,11 @@ Table prête à coller dans l'audit SEO du back-office (une ligne par page, en f
 | facture électronique paysagiste | Information puis achat | Faible | Moyen, croissant jusqu'en 2027 | `/facture-electronique-paysagiste` (créée le 24/11/2026) | Forte | 2 |
 | comparatif logiciel paysagiste, meilleur logiciel paysagiste | Comparaison | Élevée (comparateurs) | Très fort | `/comparatif-logiciel-devis-paysagiste` | Forte, mais les IA citent d'abord les comparatifs tiers | **1** |
 | logiciel paysagiste gratuit | Comparaison | Élevée (Obat, Henrri) | Moyen | `/comparatif-logiciel-devis-paysagiste` (question de la FAQ) | Moyenne | 3 |
+| logiciel devis clôture, logiciel clôturiste, devis poseur de clôture | Achat | Faible (outils américains traduits, plateformes de devis) | Moyen | `/logiciel-devis-cloture` (créée le 01/12/2026), liée à `/outils/calcul-cloture` et `/blog/calculer-prix-cloture` | Moyenne | **1** : l'article clôture est déjà en position 25 |
+| logiciel devis débroussaillage, devis obligations légales de débroussaillement (OLD) | Achat | Très faible (seulement des pages officielles) | Moyen, saisonnier (printemps) | `/logiciel-devis-debroussaillage` (créée le 01/12/2026) | Moyenne | **1** |
+| logiciel devis robot tondeuse, devis installation robot tondeuse | Achat | Très faible (fabricants, enseignes, forums) | Moyen, marché en croissance | `/logiciel-devis-robot-tondeuse` (créée le 01/12/2026) | Forte : aucun concurrent précis | 2 |
+| logiciel devis arrosage automatique, devis installateur arrosage | Achat | Très faible (outils de plan d'arrosage, plateformes de devis) | Moyen | `/logiciel-devis-arrosage-automatique` (créée le 01/12/2026) | Forte | 2 |
+| logiciel devis élagueur, logiciel arboriste, devis élagage | Achat | Faible (fiches Capterra d'outils anglophones) | Moyen | `/logiciel-devis-elagueur` (créée le 01/12/2026) | Moyenne | 2 |
 | logiciel devis bâtiment, électricien, plombier, peintre, maçon | Achat | Très élevée | Moyen (hors cœur de cible) | pages `/logiciel-devis-…` existantes | Faible | 3 |
 
 ## 3. Requêtes d'information (guides)
@@ -69,6 +74,7 @@ Table prête à coller dans l'audit SEO du back-office (une ligne par page, en f
 
 | Pages | Risque | Règle |
 |---|---|---|
+| Pages métiers (`/logiciel-devis-cloture`, `-debroussaillage`, `-robot-tondeuse`, `-arrosage-automatique`, `-elagueur`) et `/logiciel-devis-paysagiste` | « logiciel devis » | Chaque page métier ne vise que son métier (lignes de devis, unités, cas propres) et renvoie vers la page paysagiste ; ne pas y recopier les paragraphes génériques. Vérifier dans Search Console que « logiciel devis paysagiste » reste sur sa page. |
 | `/logiciel-gestion-paysagiste`, `/logiciel-gestion-chantier-paysagiste`, `/crm-paysagiste` | Trois pages « gestion » | La première est la vue d'ensemble et renvoie vers les deux autres ; chacune a son propre H1, sa propre FAQ et son propre contenu. Ne pas répéter les mêmes paragraphes. |
 | `/logiciel-devis-paysagiste` et `/logiciel-facturation-artisan` | « devis » / « facturation » | Depuis le 01/12/2026 : la première vise le devis, la seconde la facturation des paysagistes (acompte, solde, avoirs, relances, Factur-X). Ne pas créer d'autre page « facturation paysagiste ». |
 | `/logiciel-facture-electronique` et `/facture-electronique-paysagiste` | « facture électronique » | La première présente le logiciel pour tous les artisans (exemple bâtiment) ; la seconde répond aux paysagistes selon leurs clients (particuliers, entreprises, mairies). Elles se renvoient l'une à l'autre. |

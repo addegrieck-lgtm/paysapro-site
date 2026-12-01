@@ -29,7 +29,7 @@ export function Footer() {
           </div>
         </div>
 
-        <nav aria-label="Pied de page" className="grid grid-cols-2 gap-x-6 gap-y-8 py-10 sm:grid-cols-3 lg:grid-cols-5">
+        <nav aria-label="Pied de page" className="grid grid-cols-2 gap-x-6 gap-y-8 py-10 sm:grid-cols-3 lg:grid-cols-6">
           {FOOTER_NAV.map((col) => (
             <div key={col.title}>
               <h2 className="font-sans text-xs font-bold tracking-[0.14em] text-leaf uppercase">{col.title}</h2>

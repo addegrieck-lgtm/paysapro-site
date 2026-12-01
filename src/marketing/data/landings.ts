@@ -1540,6 +1540,432 @@ export const LANDINGS: Landing[] = [
       { label: 'Tarifs', to: '/tarifs' },
     ],
   },
+  {
+    path: '/logiciel-devis-cloture',
+    eyebrow: 'Logiciel de devis pour clôturistes',
+    h1: 'Logiciel de devis clôture : chiffrez au mètre linéaire, depuis le terrain',
+    intro:
+      'Grillage rigide, panneaux occultants, clôture bois, portail et portillon : un devis de clôture se joue sur le métré et sur ce qu’on oublie (poteaux d’angle, scellements, évacuation de l’ancienne clôture). Paysapro AI vous aide à mesurer sur place, à chiffrer au mètre linéaire et à faire signer le devis en ligne avant de quitter le client.',
+    summary: [
+      'Paysapro AI chiffre une clôture au mètre linéaire : vous saisissez les longueurs relevées sur le terrain, le logiciel les additionne et les reporte dans le devis.',
+      'La fourniture et la pose sont deux lignes distinctes, avec un pourcentage de chute sur la fourniture ; portail, portillon, poteaux d’angle et scellements s’ajoutent à l’unité ou au forfait.',
+      'Le calculateur gratuit de clôture donne le nombre de panneaux et de poteaux à partir de la longueur et de la largeur d’un panneau.',
+      'Le client reçoit le devis par lien, le lit sur son téléphone et le signe en ligne ; il devient un chantier suivi, puis une facture d’acompte et de solde au format Factur-X.',
+      'Paysapro AI ne dessine pas la clôture en 3D et ne configure pas les portails sur mesure : c’est un outil de devis et de suivi pour les petites entreprises.',
+    ],
+    visual: 'quote',
+    sections: [
+      {
+        heading: 'Pourquoi un devis de clôture se perd souvent sur le métré',
+        paragraphs: [
+          'Sur un devis de clôture, l’écart ne vient presque jamais du prix au mètre : il vient d’une longueur arrondie trop vite, d’un angle oublié, d’un terrain en pente ou d’un portillon ajouté au dernier moment. Chaque poteau manquant se paie sur le chantier, pas sur le devis.',
+          'Dans Paysapro AI, vous relevez chaque côté du terrain sur votre téléphone. Les longueurs sont additionnées, la chute est ajoutée sur la fourniture, et la quantité arrive directement dans les lignes du devis.',
+        ],
+      },
+      {
+        heading: 'Les lignes d’un devis de clôture',
+        list: [
+          'Fourniture de la clôture au mètre linéaire (grillage rigide, panneaux bois ou composite, occultation), avec un pourcentage de chute.',
+          'Pose au mètre linéaire, séparée de la fourniture pour que le client voie ce qu’il paie.',
+          'Poteaux d’angle, poteaux de départ et scellements béton, à l’unité.',
+          'Portail et portillon, à l’unité ou au forfait, avec leur motorisation si besoin.',
+          'Dépose et évacuation de l’ancienne clôture, débroussaillage de la limite de propriété, au forfait ou au mètre linéaire.',
+          'Location d’une tarière ou d’une mini-pelle, à la journée.',
+        ],
+      },
+      {
+        heading: 'Du calculateur gratuit au devis signé',
+        paragraphs: [
+          'Notre calculateur de clôture, gratuit et sans inscription, donne le nombre de panneaux et de poteaux à partir de la longueur à clôturer, de la largeur d’un panneau et du nombre d’angles. C’est la vérification rapide avant de commander chez le fournisseur.',
+          'Dans l’application, vos prix de fourniture et de pose sont enregistrés une fois dans le catalogue. Pour le chantier suivant, il ne reste qu’à saisir les longueurs : le devis se monte en quelques minutes, avec vos photos du terrain jointes.',
+        ],
+      },
+      {
+        heading: 'Signature sur place et suivi du chantier',
+        paragraphs: [
+          'Le devis part par SMS, WhatsApp ou e-mail. Votre client le consulte sur son téléphone et le signe en ligne, souvent pendant que vous êtes encore chez lui. Le devis signé devient un chantier, avec ses notes, ses photos avant et après, et ses règlements.',
+          'La facture d’acompte se crée en un clic, au pourcentage de votre choix, pour commander le matériel. La facture de solde déduit automatiquement l’acompte.',
+        ],
+      },
+      {
+        heading: 'Ce que Paysapro AI ne fait pas',
+        list: [
+          'Il ne dessine pas la clôture en plan ou en 3D.',
+          'Il ne configure pas les portails sur mesure et ne passe pas les commandes chez vos fournisseurs.',
+          'Il ne calcule pas automatiquement l’effet d’une pente : relevez la longueur réelle sur le terrain.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: 'Comment chiffrer une clôture au mètre linéaire ?',
+        answer:
+          'Mesurez chaque côté à clôturer, additionnez les longueurs, ajoutez une marge de chute sur la fourniture (souvent 5 %), puis multipliez par vos prix de fourniture et de pose. Ajoutez à l’unité les poteaux d’angle, le portail et le portillon, et au forfait la dépose de l’ancienne clôture.',
+      },
+      {
+        question: 'Combien de poteaux faut-il pour une clôture ?',
+        answer:
+          'Pour une clôture en panneaux, comptez un poteau de plus que le nombre de panneaux, plus un par angle. Notre calculateur de clôture gratuit fait le calcul à partir de la longueur et de la largeur d’un panneau.',
+      },
+      {
+        question: 'Paysapro AI convient-il à un clôturiste qui ne fait pas d’espaces verts ?',
+        answer:
+          'Oui. Le catalogue est entièrement modifiable : vous gardez vos prestations de clôture et de portail, et vous supprimez les autres. Le métier « Clôture » se choisit à l’inscription.',
+      },
+      {
+        question: 'Combien coûte Paysapro AI ?',
+        answer: 'L’abonnement commence à 19 € HT par mois, sans engagement, après 15 jours d’essai gratuit sans carte bancaire.',
+      },
+    ],
+    related: [
+      { label: 'Calcul de clôture (outil gratuit)', to: '/outils/calcul-cloture' },
+      { label: 'Calculer le prix d’une clôture', to: '/blog/calculer-prix-cloture' },
+      { label: 'Le logiciel de devis paysagiste', to: '/logiciel-devis-paysagiste' },
+      { label: 'Calculer la marge d’un chantier', to: '/outils/calcul-marge' },
+      { label: 'Tarifs et essai gratuit', to: '/tarifs' },
+    ],
+  },
+  {
+    path: '/logiciel-devis-debroussaillage',
+    eyebrow: 'Devis de débroussaillage',
+    h1: 'Logiciel de devis débroussaillage, pour les obligations légales et l’entretien',
+    intro:
+      'Dans les communes exposées aux feux de forêt, les propriétaires doivent débroussailler autour de leur maison, et beaucoup confient ces travaux à une entreprise. Paysapro AI vous aide à chiffrer un débroussaillage au m², à le faire signer en ligne et à proposer le passage de l’année suivante.',
+    summary: [
+      'Paysapro AI chiffre un débroussaillage au m² : vous saisissez les dimensions des zones à traiter, la surface est calculée et reportée dans le devis.',
+      'Le devis distingue le débroussaillage, l’élagage des arbres proches de la maison, le broyage ou l’évacuation des déchets verts et le déplacement.',
+      'Le client signe le devis en ligne ; le chantier garde les photos avant et après, utiles si la mairie contrôle les travaux.',
+      'Pour un entretien chaque année, vous dupliquez le devis de l’année précédente ; si votre entreprise est déclarée en services à la personne, l’attestation fiscale est générée en PDF.',
+      'Paysapro AI ne vérifie pas si une parcelle est soumise aux obligations légales de débroussaillement : le zonage se consulte en mairie ou sur les cartes officielles.',
+    ],
+    visual: 'catalog',
+    sections: [
+      {
+        heading: 'Les obligations légales de débroussaillement, une demande qui revient chaque année',
+        paragraphs: [
+          'Les obligations légales de débroussaillement (OLD) s’appliquent dans les territoires classés à risque d’incendie. Autour d’une construction, le propriétaire doit débroussailler sur 50 mètres, distance que le maire peut porter à 100 mètres. Le maire contrôle, et peut faire exécuter les travaux d’office aux frais du propriétaire.',
+          'Les sanctions sont dissuasives : contravention, et jusqu’à 50 € par m² non débroussaillé selon la réglementation. Beaucoup de propriétaires, âgés ou absents, cherchent donc une entreprise avant l’été. Un devis clair, envoyé vite, fait la différence.',
+        ],
+      },
+      {
+        heading: 'Les lignes d’un devis de débroussaillage',
+        list: [
+          'Débroussaillage au m², avec une ligne par zone si la végétation n’est pas la même partout.',
+          'Élagage des branches à moins de quelques mètres de la maison et mise à distance des houppiers, à l’unité.',
+          'Abattage d’arbres morts ou dangereux, à l’unité.',
+          'Broyage sur place ou évacuation des déchets verts, au forfait ou au m³.',
+          'Déplacement et location de matériel (broyeur, débroussailleuse à chenilles), à la journée ou au forfait.',
+        ],
+        paragraphs: [
+          'Le contenu exact des travaux dépend de l’arrêté préfectoral de votre département : reprenez-le dans les conditions du devis.',
+        ],
+      },
+      {
+        heading: 'Chiffrer au m² sans repasser par le bureau',
+        paragraphs: [
+          'Sur place, vous saisissez les longueurs et largeurs de chaque zone ; Paysapro AI calcule les surfaces et les reprend dans le devis avec votre prix au m². Vos photos du terrain sont jointes au chantier.',
+          'Le devis part le jour de la visite. Votre client le signe en ligne, et vous gardez une trace datée de son accord.',
+        ],
+      },
+      {
+        heading: 'Photos avant et après : la preuve du travail fait',
+        paragraphs: [
+          'En cas de contrôle, votre client doit pouvoir montrer que le débroussaillage a été fait. Les photos avant et après prises dans Paysapro AI restent rattachées au chantier, avec la facture. Vous pouvez les lui transmettre en même temps que la facture de solde.',
+        ],
+      },
+      {
+        heading: 'Un entretien chaque année',
+        paragraphs: [
+          'Le débroussaillage est à refaire régulièrement. Pour la saison suivante, dupliquez le devis de l’année et envoyez-le à votre client avant le printemps. Paysapro AI ne relance pas automatiquement chaque année : notez la date dans le planning du chantier.',
+          'Pour un particulier, le débroussaillage peut relever des petits travaux de jardinage en services à la personne si votre entreprise est déclarée. Vérifiez l’éligibilité de chaque prestation ; dans Paysapro AI, vous cochez celles qui sont concernées et l’attestation fiscale annuelle est générée en PDF.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: 'Comment chiffrer un débroussaillage ?',
+        answer:
+          'Mesurez la surface à traiter, appliquez un prix au m² selon la densité de la végétation, puis ajoutez l’élagage ou l’abattage des arbres à l’unité, le broyage ou l’évacuation des déchets et le déplacement. Notre calculateur de surface et notre calculateur de marge vous aident à vérifier le prix.',
+      },
+      {
+        question: 'Paysapro AI sait-il si un terrain est soumis aux OLD ?',
+        answer:
+          'Non. Le zonage des obligations légales de débroussaillement se vérifie en mairie, dans l’arrêté préfectoral ou sur les cartes officielles. Paysapro AI sert à chiffrer, faire signer et suivre les travaux.',
+      },
+      {
+        question: 'Le débroussaillage ouvre-t-il droit au crédit d’impôt ?',
+        answer:
+          'Il peut relever des petits travaux de jardinage en services à la personne, chez un particulier et si votre entreprise est déclarée. Vérifiez l’éligibilité de chaque prestation : l’abattage, par exemple, n’en fait pas partie.',
+      },
+      {
+        question: 'Puis-je faire un devis pour une commune ou un syndic ?',
+        answer:
+          'Oui. Le devis se fait de la même façon ; pour une collectivité, la facture électronique se dépose sur Chorus Pro, et Paysapro AI produit déjà chaque facture au format Factur-X.',
+      },
+    ],
+    related: [
+      { label: 'Calcul de surface (outil gratuit)', to: '/outils/calcul-surface' },
+      { label: 'Logiciel pour les contrats d’entretien', to: '/logiciel-contrat-entretien-espaces-verts' },
+      { label: 'Logiciel de devis élagueur', to: '/logiciel-devis-elagueur' },
+      { label: 'Logiciel paysagiste et services à la personne', to: '/logiciel-paysagiste-services-a-la-personne' },
+      { label: 'Tarifs et essai gratuit', to: '/tarifs' },
+    ],
+  },
+  {
+    path: '/logiciel-devis-robot-tondeuse',
+    eyebrow: 'Devis pour installateurs de robots tondeuses',
+    h1: 'Logiciel de devis pour installateur de robot tondeuse',
+    intro:
+      'Un devis d’installation de robot tondeuse mélange du matériel cher, du câble au mètre, de la main-d’œuvre et souvent un entretien chaque hiver. Paysapro AI vous aide à le présenter clairement, à le faire signer en ligne et à suivre l’installation jusqu’à la facture.',
+    summary: [
+      'Paysapro AI met sur un même devis le robot à l’unité, le câble périphérique au mètre linéaire, la station de charge, la pose et la préparation du terrain.',
+      'Les longueurs de câble relevées sur place sont additionnées et reprises dans le devis ; la surface de pelouse se calcule à partir de vos mesures.',
+      'Vous enregistrez vos modèles de robots et vos accessoires dans le catalogue, avec votre prix d’achat et votre prix de vente : la marge de chaque devis est visible.',
+      'Le client signe en ligne ; la facture d’acompte couvre la commande du robot, la facture de solde suit la mise en service.',
+      'Paysapro AI ne se connecte pas aux applications des fabricants et ne trace pas le plan du câble : c’est un outil de devis et de suivi.',
+    ],
+    visual: 'phone',
+    sections: [
+      {
+        heading: 'Un devis qui mélange matériel, câble et main-d’œuvre',
+        paragraphs: [
+          'Sur un devis d’installation, le robot représente souvent la plus grosse ligne, mais c’est le reste qui fait la marge : le câble périphérique, les cavaliers, l’enfouissement, l’abri, la préparation de la pelouse. Un client qui ne voit qu’un total compare avec le prix du robot en magasin.',
+          'En séparant chaque ligne, votre devis montre ce que vous apportez : un terrain préparé, un câble enterré à l’abri des scarificateurs et des rongeurs, un réglage fait par un professionnel.',
+        ],
+      },
+      {
+        heading: 'Les lignes d’un devis d’installation',
+        list: [
+          'Robot tondeuse à l’unité, avec la référence du modèle adapté à la surface et à la pente.',
+          'Câble périphérique et câble guide au mètre linéaire, avec un pourcentage de chute.',
+          'Pose et enfouissement du câble au mètre linéaire, ou au forfait selon la surface.',
+          'Station de charge, abri, alimentation électrique, à l’unité.',
+          'Préparation du terrain : nivellement, reprise de la pelouse, au m².',
+          'Mise en service, réglages et prise en main avec le client, au forfait.',
+          'Entretien d’hiver (nettoyage, lames, contrôle, stockage), au forfait par an.',
+        ],
+      },
+      {
+        heading: 'Vos robots et vos prix dans le catalogue',
+        paragraphs: [
+          'Vous créez une fois vos modèles de robots, vos câbles et vos prestations dans le catalogue de Paysapro AI, avec leur unité, votre prix d’achat et votre prix de vente. À chaque devis, vous choisissez le modèle, saisissez les longueurs et la surface, et le total se calcule.',
+          'La marge s’affiche sur le devis, dans l’application seulement : vous voyez tout de suite si une remise est encore possible.',
+        ],
+      },
+      {
+        heading: 'Signature, acompte et mise en service',
+        paragraphs: [
+          'Le devis part par lien ; le client le lit sur son téléphone et le signe en ligne. Une facture d’acompte permet de commander le robot. Le chantier garde les photos du terrain et de la pose, utiles si vous devez revenir chercher une coupure de câble.',
+          'Après la mise en service, la facture de solde déduit l’acompte. Chaque facture est produite au format électronique Factur-X.',
+        ],
+      },
+      {
+        heading: 'Proposer l’entretien chaque hiver',
+        paragraphs: [
+          'L’entretien d’hiver fidélise vos clients et remplit vos mois creux. Dans Paysapro AI, vous dupliquez le devis d’entretien de l’année précédente et vous l’envoyez à l’automne. Le logiciel ne crée pas de facture périodique automatique : chaque saison fait l’objet d’un devis.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: 'Comment présenter un devis d’installation de robot tondeuse ?',
+        answer:
+          'Séparez le robot, le câble au mètre linéaire, la pose, la préparation du terrain et la mise en service. Le client comprend ce qu’il paie au-delà du prix du robot, et vous pouvez ajuster une ligne sans tout refaire.',
+      },
+      {
+        question: 'Paysapro AI fonctionne-t-il avec les robots sans câble ?',
+        answer:
+          'Oui : le devis ne dépend pas de la technologie du robot. Pour un modèle à antenne, remplacez les lignes de câble par la station de référence et le paramétrage des zones.',
+      },
+      {
+        question: 'Puis-je voir ma marge sur le robot ?',
+        answer:
+          'Oui. Chaque article du catalogue a un prix d’achat et un prix de vente ; la marge du devis s’affiche dans l’application, jamais sur le document envoyé au client.',
+      },
+      {
+        question: 'Combien coûte Paysapro AI ?',
+        answer: 'L’abonnement commence à 19 € HT par mois, sans engagement, après 15 jours d’essai gratuit sans carte bancaire.',
+      },
+    ],
+    related: [
+      { label: 'Coefficient de vente : prix du matériel revendu', to: '/outils/coefficient-de-vente' },
+      { label: 'Calcul de surface (outil gratuit)', to: '/outils/calcul-surface' },
+      { label: 'Logiciel pour les contrats d’entretien', to: '/logiciel-contrat-entretien-espaces-verts' },
+      { label: 'Le logiciel de devis paysagiste', to: '/logiciel-devis-paysagiste' },
+      { label: 'Tarifs et essai gratuit', to: '/tarifs' },
+    ],
+  },
+  {
+    path: '/logiciel-devis-arrosage-automatique',
+    eyebrow: 'Devis d’arrosage automatique',
+    h1: 'Logiciel de devis pour installateur d’arrosage automatique',
+    intro:
+      'Tuyaux, arroseurs, goutte-à-goutte, électrovannes, programmateur, tranchées : un devis d’arrosage automatique compte beaucoup de lignes, et le client veut comprendre ce qu’il paie. Paysapro AI vous aide à chiffrer au mètre et au m² depuis le jardin, puis à faire signer le devis en ligne.',
+    summary: [
+      'Paysapro AI chiffre un arrosage automatique ligne par ligne : tuyaux et tranchées au mètre linéaire, zones arrosées au m², arroseurs, électrovannes et programmateur à l’unité.',
+      'Les longueurs et les surfaces relevées sur place sont calculées et reportées dans le devis, avec vos photos du jardin.',
+      'Le catalogue garde vos prix d’achat et de vente : la marge du devis est visible dans l’application.',
+      'Le client signe en ligne ; la remise en route de printemps et l’hivernage se proposent chaque année en dupliquant le devis.',
+      'Paysapro AI ne dessine pas le réseau et ne calcule pas les débits ni les pertes de charge : faites l’étude hydraulique avec l’outil de votre fournisseur.',
+    ],
+    visual: 'dashboard',
+    sections: [
+      {
+        heading: 'Un devis d’arrosage compte beaucoup de lignes',
+        paragraphs: [
+          'Un système enterré, c’est une étude, des tranchées, plusieurs dizaines de mètres de tuyaux, des arroseurs par zone, des électrovannes, un regard, un programmateur, parfois une pompe ou une cuve. Un devis au forfait global rassure peu le client et vous laisse sans marge de manœuvre quand il veut enlever une zone.',
+          'Avec un devis détaillé, le client voit chaque zone et peut arbitrer : garder le goutte-à-goutte des massifs, repousser l’arrosage du potager. Vous ajustez une ligne, pas tout le devis.',
+        ],
+      },
+      {
+        heading: 'Les lignes d’un devis d’arrosage automatique',
+        list: [
+          'Étude et plan d’arrosage, au forfait.',
+          'Tranchées et remise en état de la pelouse, au mètre linéaire.',
+          'Tuyau polyéthylène et goutte-à-goutte, au mètre linéaire, avec un pourcentage de chute.',
+          'Arroseurs, tuyères et turbines, à l’unité ; zones arrosées au m².',
+          'Électrovannes, regard, programmateur, sonde de pluie, à l’unité.',
+          'Pompe, cuve ou raccordement au réseau, à l’unité ou au forfait.',
+          'Mise en service, réglage et explication au client, au forfait.',
+        ],
+      },
+      {
+        heading: 'Mesurer sur place, chiffrer tout de suite',
+        paragraphs: [
+          'Vous saisissez dans Paysapro AI les dimensions des pelouses et des massifs et les longueurs de tranchées. Surfaces et linéaires sont calculés et repris dans le devis, avec vos prix enregistrés dans le catalogue.',
+          'Le devis part le jour de la visite par SMS, WhatsApp ou e-mail, et le client le signe en ligne. La facture d’acompte couvre le matériel ; la facture de solde suit la mise en service.',
+        ],
+      },
+      {
+        heading: 'Hivernage et remise en route : un revenu chaque année',
+        paragraphs: [
+          'Un arrosage enterré se purge à l’automne et se remet en route au printemps. Ce sont deux interventions faciles à vendre à vos clients équipés. Dans Paysapro AI, vous dupliquez le devis de l’année précédente et vous l’envoyez avant la saison. Le logiciel ne crée pas de facture périodique automatique.',
+        ],
+      },
+      {
+        heading: 'Ce que Paysapro AI ne fait pas',
+        list: [
+          'Il ne dessine pas le plan du réseau d’arrosage.',
+          'Il ne calcule pas les débits, la pression ni les pertes de charge.',
+          'Il ne pilote pas les programmateurs connectés des fabricants.',
+        ],
+        paragraphs: [
+          'Faites l’étude hydraulique avec l’outil de votre fournisseur, puis reportez les quantités dans le devis.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: 'Comment chiffrer un arrosage automatique ?',
+        answer:
+          'Mesurez les surfaces à arroser et les longueurs de tranchées, comptez les arroseurs et les électrovannes par zone, puis ajoutez le programmateur, la source d’eau et la mise en service. Séparez la fourniture et la pose pour que le client voie ce qu’il paie.',
+      },
+      {
+        question: 'Paysapro AI calcule-t-il les débits ?',
+        answer:
+          'Non. Il calcule les surfaces et les longueurs et les reporte dans le devis. L’étude des débits et de la pression se fait avec l’outil de votre fournisseur de matériel d’arrosage.',
+      },
+      {
+        question: 'Puis-je mettre l’arrosage dans un devis de création de jardin ?',
+        answer:
+          'Oui. Un même devis peut regrouper la pelouse, les plantations, la clôture et l’arrosage, chacun dans sa section, avec ses unités et ses prix.',
+      },
+      {
+        question: 'Combien coûte Paysapro AI ?',
+        answer: 'L’abonnement commence à 19 € HT par mois, sans engagement, après 15 jours d’essai gratuit sans carte bancaire.',
+      },
+    ],
+    related: [
+      { label: 'Calcul de surface (outil gratuit)', to: '/outils/calcul-surface' },
+      { label: 'Le logiciel de devis paysagiste', to: '/logiciel-devis-paysagiste' },
+      { label: 'Coefficient de vente : prix du matériel revendu', to: '/outils/coefficient-de-vente' },
+      { label: 'Logiciel de gestion de chantier paysagiste', to: '/logiciel-gestion-chantier-paysagiste' },
+      { label: 'Tarifs et essai gratuit', to: '/tarifs' },
+    ],
+  },
+  {
+    path: '/logiciel-devis-elagueur',
+    eyebrow: 'Logiciel de devis pour élagueurs',
+    h1: 'Logiciel de devis élagueur : chiffrez arbre par arbre, depuis le jardin',
+    intro:
+      'Élagage, taille de réduction, abattage, démontage par rétention, dessouchage, broyage : un devis d’élagueur se chiffre arbre par arbre, et la photo vaut souvent mieux qu’une longue description. Paysapro AI vous aide à monter ce devis sur place, photos à l’appui, et à le faire signer en ligne.',
+    summary: [
+      'Paysapro AI chiffre un devis d’élagage arbre par arbre : une ligne par intervention, à l’unité, avec la description de l’arbre (essence, hauteur, accès).',
+      'Les photos prises sur place sont rattachées au chantier : vous et votre client savez exactement de quel arbre on parle.',
+      'Le broyage, l’évacuation du bois, le dessouchage, la nacelle ou la location de matériel s’ajoutent au forfait, à la journée ou au m³.',
+      'Le client signe le devis en ligne ; le chantier garde les photos avant et après, puis la facture au format Factur-X.',
+      'Paysapro AI ne réalise pas de diagnostic sanitaire des arbres et ne gère pas les déclarations de travaux : c’est un outil de devis et de suivi.',
+    ],
+    visual: 'phone',
+    sections: [
+      {
+        heading: 'Un devis d’élagage se chiffre arbre par arbre',
+        paragraphs: [
+          'Deux chênes de même hauteur ne se chiffrent pas pareil : l’un surplombe la toiture, l’autre est en fond de jardin. L’accès, la rétention, la présence de lignes électriques et l’évacuation du bois font le prix. Un devis global « élagage de 3 arbres » laisse la porte ouverte aux malentendus.',
+          'Dans Paysapro AI, chaque arbre devient une ligne : l’intervention, l’essence, la hauteur approximative, les contraintes d’accès. Le client relit, reconnaît ses arbres, et signe.',
+        ],
+      },
+      {
+        heading: 'Les lignes d’un devis d’élagueur',
+        list: [
+          'Élagage ou taille de réduction, à l’unité par arbre.',
+          'Abattage direct ou démontage par rétention, à l’unité.',
+          'Dessouchage, à l’unité selon le diamètre de la souche.',
+          'Broyage des branches sur place ou évacuation, au forfait ou au m³.',
+          'Débitage du bois en bûches laissé au client, au forfait.',
+          'Location de nacelle, de broyeur ou de rogneuse, à la journée.',
+          'Taille de haies au mètre linéaire, si vous la proposez aussi.',
+        ],
+      },
+      {
+        heading: 'Les photos, au cœur du devis',
+        paragraphs: [
+          'Sur place, vous photographiez chaque arbre depuis l’application. Les photos restent rattachées au chantier : de retour au dépôt, l’équipe sait quel arbre traiter et comment y accéder. Après l’intervention, les photos après complètent le dossier.',
+          'Vous pouvez aussi dicter le devis : dites par exemple « élagage d’un chêne de 15 mètres et broyage sur place », les lignes sont proposées et vous vérifiez les montants avant de les ajouter.',
+        ],
+      },
+      {
+        heading: 'Signature, acompte et facture',
+        paragraphs: [
+          'Le devis part par lien le jour de la visite ; le client le lit sur son téléphone et le signe en ligne. Une facture d’acompte peut être émise à la signature, la facture de solde après le chantier. Chaque facture est produite au format électronique Factur-X.',
+        ],
+      },
+      {
+        heading: 'Élagage et services à la personne',
+        paragraphs: [
+          'Chez un particulier, certains travaux d’entretien des arbres et des haies peuvent relever des petits travaux de jardinage en services à la personne, si votre entreprise est déclarée. Vérifiez l’éligibilité de chaque prestation : l’abattage et le dessouchage, par exemple, n’en font pas partie. Dans Paysapro AI, vous cochez les lignes concernées et l’attestation fiscale annuelle est générée en PDF.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: 'Comment faire un devis d’élagage ?',
+        answer:
+          'Décrivez chaque arbre (essence, hauteur, accès) et l’intervention prévue, chiffrez-la à l’unité, puis ajoutez le broyage ou l’évacuation du bois, le dessouchage et la location de matériel. Joignez des photos pour éviter toute confusion sur les arbres concernés.',
+      },
+      {
+        question: 'Paysapro AI est-il adapté aux arboristes grimpeurs ?',
+        answer:
+          'Oui. Le métier « Élagage » se choisit à l’inscription, et le catalogue est entièrement modifiable : vous gardez vos prestations d’élagage, d’abattage et de dessouchage avec vos propres prix.',
+      },
+      {
+        question: 'L’élagage ouvre-t-il droit au crédit d’impôt ?',
+        answer:
+          'Certains travaux d’entretien des arbres chez un particulier peuvent relever des services à la personne, si votre entreprise est déclarée. L’abattage et le dessouchage n’en font pas partie : vérifiez chaque prestation.',
+      },
+      {
+        question: 'Combien coûte Paysapro AI ?',
+        answer: 'L’abonnement commence à 19 € HT par mois, sans engagement, après 15 jours d’essai gratuit sans carte bancaire.',
+      },
+    ],
+    related: [
+      { label: 'Logiciel de devis débroussaillage', to: '/logiciel-devis-debroussaillage' },
+      { label: 'L’application de chantier du paysagiste', to: '/application-paysagiste' },
+      { label: 'Logiciel paysagiste et services à la personne', to: '/logiciel-paysagiste-services-a-la-personne' },
+      { label: 'Le logiciel de devis paysagiste', to: '/logiciel-devis-paysagiste' },
+      { label: 'Tarifs et essai gratuit', to: '/tarifs' },
+    ],
+  },
 ];
 
 export function landingByPath(path: string) {
