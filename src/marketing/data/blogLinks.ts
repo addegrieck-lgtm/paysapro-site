@@ -26,7 +26,7 @@ export const AUTO_LINKS: { pattern: RegExp; to: string }[] = [
   { pattern: /attestations? fiscales?|avance immédiate|crédit d[’']impôt/i, to: '/logiciel-paysagiste-services-a-la-personne' },
   { pattern: /contrats? d[’']entretien/i, to: '/logiciel-contrat-entretien-espaces-verts' },
   { pattern: /Factur-X|facturation électronique|factures? électroniques?/i, to: '/logiciel-facture-electronique' },
-  { pattern: /factures? d[’']acompte|factures? de solde|numérotation continue|\bun avoir\b/i, to: '/logiciel-facturation-artisan' },
+  { pattern: /factures? d[’']acompte|factures? de solde|numérotation continue|\bun avoir\b|logiciels? de facturation|factures? impayées?/i, to: '/logiciel-facturation-artisan' },
   { pattern: /taux réduits?(?: de TVA)?/i, to: '/blog/tva-travaux-renovation-taux-reduit' },
   { pattern: /artisans? du BTP|artisans? du bâtiment|(?:assurance|garantie) décennale/i, to: '/logiciel-facturation-artisan' },
   { pattern: /terre végétale/i, to: '/outils/calcul-volume' },

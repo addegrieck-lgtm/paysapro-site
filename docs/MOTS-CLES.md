@@ -26,7 +26,7 @@ Table prête à coller dans l'audit SEO du back-office (une ligne par page, en f
 |---|---|---|---|---|---|---|
 | logiciel devis paysagiste | Achat | Élevée (Sellsy, Qonto, Abby, Obat, comparateurs) | Très fort | `/logiciel-devis-paysagiste` | Forte : question type posée aux IA | **1** |
 | logiciel devis jardinier, logiciel création devis jardinage | Achat | Moyenne | Fort | `/logiciel-devis-paysagiste` (même intention : ne pas créer de page « jardinier ») | Forte | 1 |
-| logiciel facturation paysagiste, logiciel devis facture paysagiste | Achat | Élevée | Très fort | `/logiciel-devis-paysagiste` (titre « devis et facture ») | Forte | 1 |
+| logiciel facturation paysagiste, logiciel devis facture paysagiste, logiciel facturation jardinier | Achat | Moyenne | Très fort | `/logiciel-facturation-artisan`, réorientée « Logiciel de facturation paysagiste » le 01/12/2026 (la page devis ne vise plus que le devis) | Forte | **1** |
 | logiciel paysagiste, logiciel pour paysagiste | Comparaison | Élevée (comparateurs, Extrabat, logiciels de plans 3D mêlés) | Fort | `/logiciel-gestion-paysagiste` | Forte | 1 |
 | logiciel gestion entreprise paysagiste, logiciel artisan paysagiste | Achat | Moyenne | Fort | `/logiciel-gestion-paysagiste` | Moyenne | 2 |
 | logiciel gestion chantier paysagiste, logiciel suivi chantier jardinier, application suivi de chantier | Achat | Moyenne | Fort | `/logiciel-gestion-chantier-paysagiste` (créée le 10/11/2026) | Moyenne | **1** |
@@ -70,7 +70,7 @@ Table prête à coller dans l'audit SEO du back-office (une ligne par page, en f
 | Pages | Risque | Règle |
 |---|---|---|
 | `/logiciel-gestion-paysagiste`, `/logiciel-gestion-chantier-paysagiste`, `/crm-paysagiste` | Trois pages « gestion » | La première est la vue d'ensemble et renvoie vers les deux autres ; chacune a son propre H1, sa propre FAQ et son propre contenu. Ne pas répéter les mêmes paragraphes. |
-| `/logiciel-devis-paysagiste` et `/logiciel-facturation-artisan` | « facturation » | La première vise les paysagistes, la seconde les artisans du bâtiment. Ne pas créer de page « logiciel facturation paysagiste ». |
+| `/logiciel-devis-paysagiste` et `/logiciel-facturation-artisan` | « devis » / « facturation » | Depuis le 01/12/2026 : la première vise le devis, la seconde la facturation des paysagistes (acompte, solde, avoirs, relances, Factur-X). Ne pas créer d'autre page « facturation paysagiste ». |
 | `/logiciel-facture-electronique` et `/facture-electronique-paysagiste` | « facture électronique » | La première présente le logiciel pour tous les artisans (exemple bâtiment) ; la seconde répond aux paysagistes selon leurs clients (particuliers, entreprises, mairies). Elles se renvoient l'une à l'autre. |
 | `/logiciel-contrat-entretien-espaces-verts` et `/blog/contrat-entretien-jardin` | « contrat d'entretien » | La page logiciel vise l'outil ; l'article explique quoi écrire dans le contrat. |
 | `/comparatif-logiciel-devis-paysagiste` et `/blog/choisir-logiciel-devis-paysagiste` | « quel logiciel » | Le comparatif compare des produits nommés ; l'article explique les critères de choix. Ils se renvoient l'un à l'autre. |

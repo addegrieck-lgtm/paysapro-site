@@ -38,36 +38,41 @@ export interface Landing {
 export const LANDINGS: Landing[] = [
   {
     path: '/logiciel-facturation-artisan',
-    btpSample: 'renovation',
-    eyebrow: 'Devis et factures pour artisans',
-    h1: 'Logiciel de facturation pour artisan : devis et factures sur mobile.',
-    intro: 'Avec Paysapro AI, logiciel de facturation pour artisan, le devis signé devient une facture d’acompte, puis une facture de solde, en un clic. Numérotation continue, mentions obligatoires, PDF à vos couleurs et suivi des encaissements : pour les artisans du bâtiment comme pour les paysagistes.',
+    eyebrow: 'Logiciel de facturation paysagiste',
+    h1: 'Logiciel de facturation paysagiste : du devis signé à la facture payée.',
+    intro: 'Avec Paysapro AI, logiciel de facturation pour paysagistes, jardiniers et artisans du paysage, le devis signé devient une facture d’acompte puis une facture de solde, en un clic et sans ressaisie. Les factures impayées se relancent depuis le téléphone, et chaque facture est déjà au format électronique Factur-X.',
     summary: [
-      'Paysapro AI établit vos factures d’acompte, de solde et vos avoirs directement depuis le devis signé, sans ressaisie.',
-      'Les factures sont numérotées automatiquement dans une séquence continue et ne peuvent plus être modifiées une fois émises, comme l’exige la loi.',
-      'Elles reprennent les mentions obligatoires : identité de l’entreprise, assurance décennale, TVA par taux, échéance, pénalités de retard et indemnité de 40 €.',
-      'Vous voyez à tout moment ce qui a été facturé et ce qui reste à encaisser.',
-      'Chaque facture est produite au format électronique Factur-X (profil EN 16931), l’un des formats de la réforme de 2026-2027 ; le raccordement à une plateforme agréée est en préparation pour septembre 2027.',
+      'Paysapro AI établit les factures d’acompte, de solde et les avoirs des paysagistes directement depuis le devis signé, sans ressaisie.',
+      'Les factures sont numérotées dans une séquence continue et ne peuvent plus être modifiées une fois émises, comme l’exige la loi.',
+      'Elles reprennent les mentions obligatoires : identité de l’entreprise, TVA par taux ou franchise, échéance, pénalités de retard et indemnité de 40 €.',
+      'Les factures impayées sont repérées et se relancent par SMS, WhatsApp ou e-mail, avec un message de plus en plus ferme à chaque relance.',
+      'Chaque facture est produite au format électronique Factur-X (profil EN 16931), prêt pour la réforme de septembre 2027 ; le raccordement à une plateforme agréée est en préparation.',
     ],
     visual: 'quote',
     sections: [
       {
-        heading: 'Du devis signé à la facture, en un clic',
+        heading: 'Un logiciel de facturation pensé pour le paysage',
         paragraphs: [
-          'Dès que le client a signé, le devis propose deux boutons : « Facture d’acompte » et « Facturer tout le devis ». L’acompte reprend le pourcentage de votre choix, ventilé par taux de TVA. La facture de solde reprend toutes les prestations et déduit automatiquement les acomptes déjà facturés.',
-          'Aucun chiffre n’est ressaisi : quantités, prix, lots et taux de TVA viennent du devis que votre client a accepté.',
+          'Un logiciel de facturation généraliste vous fait tout ressaisir : les prestations, les quantités au m² ou au mètre linéaire, la TVA. Dans Paysapro AI, la facture part du devis que votre client a signé : engazonnement, plantations, clôture, taille ou évacuation des déchets verts sont repris tels quels, avec leurs unités et leurs prix.',
+          'Le même outil sert du rendez-vous chez le client jusqu’à l’encaissement : devis sur le chantier, signature en ligne, factures, paiements reçus et relances.',
         ],
       },
       {
-        heading: 'Un logiciel de facturation d’artisan conforme, sans y penser',
+        heading: 'Facture d’acompte et facture de solde, en un clic',
+        paragraphs: [
+          'Dès que le client a signé, le devis propose deux boutons : « Facture d’acompte » et « Facturer tout le devis ». L’acompte reprend le pourcentage de votre choix, ventilé par taux de TVA. La facture de solde reprend toutes les prestations et déduit automatiquement les acomptes déjà facturés.',
+          'Pour un contrat d’entretien sur la saison, vous facturez l’acompte à la signature puis le solde ; les règlements intermédiaires s’enregistrent sur le chantier pour suivre ce qui reste dû.',
+        ],
+      },
+      {
+        heading: 'Des factures de paysagiste conformes, sans y penser',
         list: [
           'Numérotation chronologique et continue, attribuée automatiquement (F2026-0001, F2026-0002…).',
           'Coordonnées de l’entreprise et du client figées au moment de l’émission.',
-          'TVA détaillée par taux, franchise de TVA ou autoliquidation selon votre situation.',
-          'Assurance décennale, date d’échéance, pénalités de retard et indemnité forfaitaire de 40 €.',
-          'SIREN du client professionnel et catégorie de l’opération, demandés par la réforme.',
+          'TVA détaillée par taux, franchise en base de TVA pour les micro-entrepreneurs, ou autoliquidation en sous-traitance.',
+          'Date d’échéance, pénalités de retard et indemnité forfaitaire de 40 € pour les clients professionnels.',
+          'SIREN du client professionnel et catégorie de l’opération, demandés par la réforme de la facture électronique.',
           'PDF à vos couleurs, à télécharger, partager ou envoyer par e-mail.',
-          'Format Factur-X : le PDF contient aussi les données structurées de la facture, lisibles par les logiciels comptables.',
         ],
       },
       {
@@ -77,9 +82,16 @@ export const LANDINGS: Landing[] = [
         ],
       },
       {
-        heading: 'Ce qui reste à encaisser',
+        heading: 'Suivre les paiements et relancer les factures impayées',
         paragraphs: [
           'Les acomptes et soldes reçus s’enregistrent sur le chantier. Chaque facture affiche son état : payée, partiellement payée ou à encaisser, et la liste des factures totalise ce qui reste dû.',
+          'Quand une échéance est dépassée, Paysapro AI la signale et prépare le message de relance : un rappel avant l’échéance, puis une relance cordiale, une deuxième relance et une relance ferme qui rappelle les pénalités. Vous l’envoyez depuis votre téléphone, par SMS, WhatsApp ou e-mail, et chaque relance est notée dans l’historique du chantier.',
+        ],
+      },
+      {
+        heading: 'Services à la personne : l’attestation fiscale en plus',
+        paragraphs: [
+          'Si votre entreprise est déclarée en services à la personne, les prestations d’entretien éligibles sont repérées sur le devis. En début d’année, Paysapro AI génère l’attestation fiscale de chaque client en PDF, à partir des règlements enregistrés.',
         ],
       },
       {
@@ -90,16 +102,20 @@ export const LANDINGS: Landing[] = [
       },
     ],
     faq: [
+      { question: 'Quel logiciel de facturation pour un paysagiste ?', answer: 'Un logiciel qui part du devis signé, sans ressaisie, gère l’acompte et le solde, numérote les factures en continu, suit les paiements et produit des factures au format électronique pour la réforme de 2027. C’est ce que fait Paysapro AI, sur téléphone comme sur ordinateur, avec en plus l’attestation fiscale des services à la personne.' },
       { question: 'Puis-je faire une facture sans devis ?', answer: 'Les factures partent d’un devis accepté ou signé : c’est ce qui garantit que les montants correspondent à ce que le client a validé. Pour une petite intervention, créez un devis rapide, faites-le accepter, puis facturez-le.' },
       { question: 'Puis-je modifier une facture après l’avoir émise ?', answer: 'Non, et c’est voulu : une facture émise est un document comptable définitif. En cas d’erreur, créez un avoir depuis la facture, puis émettez une nouvelle facture corrigée.' },
+      { question: 'Les relances de factures sont-elles envoyées automatiquement ?', answer: 'Non. Paysapro AI repère les factures en retard et prépare le message adapté ; c’est vous qui l’envoyez par SMS, WhatsApp ou e-mail, au moment que vous choisissez. Chaque relance envoyée est notée dans l’historique.' },
       { question: 'Paysapro AI est-il compatible avec la facture électronique 2027 ?', answer: 'Oui pour le format : chaque facture est produite en Factur-X, profil EN 16931, l’un des formats retenus par la réforme. Le raccordement à une plateforme agréée, nécessaire pour transmettre les factures et les données à l’administration, est en préparation pour l’échéance de septembre 2027 qui concerne les TPE.' },
       { question: 'Mes factures sont-elles conservées ?', answer: 'Oui : elles sont enregistrées en ligne, ne peuvent être ni modifiées ni supprimées depuis l’application, et restent consultables même sans abonnement actif.' },
     ],
     related: [
-      { label: 'Facture électronique Factur-X', to: '/logiciel-facture-electronique' },
       { label: 'Le logiciel de devis paysagiste', to: '/logiciel-devis-paysagiste' },
+      { label: 'Facture électronique : ce qui change pour les paysagistes', to: '/facture-electronique-paysagiste' },
       { label: 'Facture d’acompte : mode d’emploi', to: '/blog/facture-acompte-travaux' },
       { label: 'Mentions obligatoires d’une facture', to: '/blog/mentions-obligatoires-facture-artisan' },
+      { label: 'Contrats d’entretien d’espaces verts', to: '/logiciel-contrat-entretien-espaces-verts' },
+      { label: 'Attestation fiscale et services à la personne', to: '/logiciel-paysagiste-services-a-la-personne' },
       { label: 'Tarifs', to: '/tarifs' },
     ],
   },
@@ -169,7 +185,7 @@ export const LANDINGS: Landing[] = [
       { label: 'Factur-X expliqué aux artisans', to: '/blog/factur-x-artisan' },
       { label: 'Facture électronique : ce qui change pour les paysagistes', to: '/facture-electronique-paysagiste' },
       { label: 'Facture électronique : ce qui change en 2026-2027', to: '/blog/facturation-electronique-artisans' },
-      { label: 'Devis et factures pour artisans', to: '/logiciel-facturation-artisan' },
+      { label: 'Logiciel de facturation paysagiste', to: '/logiciel-facturation-artisan' },
       { label: 'Tarifs', to: '/tarifs' },
     ],
   },
@@ -489,12 +505,12 @@ export const LANDINGS: Landing[] = [
   {
     path: '/logiciel-devis-paysagiste',
     video: DEVIS_VIDEO,
-    eyebrow: 'Logiciel de devis et facturation paysagiste',
-    h1: 'Le logiciel de devis et factures pensé pour les paysagistes.',
+    eyebrow: 'Logiciel de devis paysagiste',
+    h1: 'Le logiciel de devis pensé pour les paysagistes.',
     intro:
       'Paysapro AI, logiciel de devis pour paysagistes et entreprises du paysage, transforme votre visite de chantier en devis professionnel : photos, métrés, prestations issues de votre catalogue, total TTC et signature du client, puis facture en un clic. Le tout depuis votre téléphone.',
     summary: [
-      "Paysapro AI est un logiciel de devis et de facturation conçu pour les paysagistes, jardiniers et entreprises du paysage, utilisable depuis un smartphone.",
+      "Paysapro AI est un logiciel de devis conçu pour les paysagistes, jardiniers et entreprises du paysage, utilisable depuis un smartphone ; le devis signé se facture ensuite en un clic.",
       "Il calcule les surfaces, linéaires et volumes à partir de vos mesures, et applique les prix de votre propre catalogue.",
       "Le devis reprend vos informations d’entreprise, la TVA, l’acompte et vos conditions ; le client peut le signer en ligne.",
       "L’essai est gratuit pendant 15 jours, sans carte bancaire."
@@ -566,6 +582,7 @@ export const LANDINGS: Landing[] = [
       },
     ],
     related: [
+      { label: 'Logiciel de facturation paysagiste : acompte, solde, relances', to: '/logiciel-facturation-artisan' },
       { label: 'Comparatif 2026 des logiciels de devis pour paysagistes', to: '/comparatif-logiciel-devis-paysagiste' },
       { label: 'Voir un exemple de devis paysagiste commenté', to: '/modele-devis-paysagiste' },
       { label: 'Comment faire un devis paysagiste ?', to: '/blog/comment-faire-un-devis-paysagiste' },
